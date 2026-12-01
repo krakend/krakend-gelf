@@ -2,14 +2,14 @@
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/krakend/krakend-gelf)](https://goreportcard.com/report/github.com/krakend/krakend-gelf)
 
-A gelf (Graylog Extended Log Format) Writer for [KrakenD](https://krakend.io) loggers.
+A GELF (Graylog Extended Log Format) writer for [KrakenD](https://www.krakend.io) loggers. See the [documentation](https://www.krakend.io/docs/logging/graylog-gelf/).
 
 ## How to use it
 
 This package just return a gelf writer with the configuration provided via KrakenD ExtraConfig.
 
 You need to add the Writer to the logger writers.
-This example uses [KrakenD-gologging](https://github.com/devopsfaith/krakend-gologging).
+This example uses [KrakenD-gologging](https://github.com/krakend/krakend-gologging).
 
 Import the package
 
